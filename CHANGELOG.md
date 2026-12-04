@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Ruby 4.0 compatibility: add `ostruct` runtime dependency, update dev gems.
+
 ## [v0.18.0]
 
 - Bring tests in accordance to API changes in v0.18.0

@@ -21,6 +21,7 @@ Gem::Specification.new do |gem|
 
   gem.require_paths = ['lib']
   gem.required_ruby_version = '>= 2.6', '< 4.1'
+  gem.add_dependency 'ostruct', '~> 0.6'
   gem.add_dependency 'rest-client', '~> 2.1'
   gem.add_development_dependency 'byebug', '~> 11.1'
   gem.add_development_dependency 'rake', '~> 13.0'
